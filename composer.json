@@ -1,0 +1,9 @@
+{
+    "name": "genius/oop",
+    "autoload": {
+        "psr-4": {
+            "OOP\\src\\": "src/"
+        }
+    },
+    "require": {}
+}

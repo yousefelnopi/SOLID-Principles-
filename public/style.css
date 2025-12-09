@@ -1,0 +1,174 @@
+/* ===== Reset & Base ===== */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f0f4ff, #e0f7ff);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ===== Heading Styling ===== */
+h1 {
+    color: #2c3e50; 
+    margin-bottom: 25px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px; 
+}
+
+
+
+/* ===== Form Styling ===== */
+form {
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: transform 0.3s ease;
+}
+
+form:hover {
+    transform: scale(1.02);
+}
+
+form label {
+    font-weight: 600;
+    color: #0056b3;
+}
+
+form input, form select {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus, form select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+form button {
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* ===== Table Styling ===== */
+h2 {
+    margin-top: 30px;
+    color: #007bff;
+    text-align: center;
+}
+
+
+table {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #007bff;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #e0f2ff;
+    transition: background 0.3s ease;
+}
+
+/* ===== Response Box ===== */
+.response {
+    text-align: center;
+    font-weight: bold;
+    color: #28a745;
+    margin-top: 15px;
+    font-size: 1.1em;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    form, table {
+        width: 95%;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+}
+
+/* ===== Delete Button Styling ===== */
+form button.delete-btn,
+table button.delete-btn {
+    background-color: #e74c3c; /* لون أحمر جذاب */
+    color: #fff;
+    border: none;
+    border-radius: 50%; /* شكل دائري */
+    width: 30px;
+    height: 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button.delete-btn:hover,
+table button.delete-btn:hover {
+    background-color: #c0392b; /* تدرج داكن عند المرور */
+    transform: scale(1.1); /* تكبير بسيط عند المرور */
+}
+
